@@ -1,6 +1,7 @@
 # 💾 JustFormat
 
 **Free clean, Efficient Windows drive formatter with built-in write-protection removal and real-time live formatting process log — zero bloatware, just what you need.**
+![JustFormat Gray Theme](GUI-GRAY.jpg)
 
 [License: GPL v3](https://www.gnu.org/licenses/gpl-3.0) [Platform:[ Open Source](https://github.com/IJUST-Apps)](https://ijust-apps.github.io/) [Support on Ko-fi](https://ko-fi.com/ijustapps)
 
