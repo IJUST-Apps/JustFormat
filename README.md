@@ -24,7 +24,6 @@
 - 📜 **Direct Real-Time Logs:** Built-in live log console shows exact status updates, commands, and results at every step so you are never left guessing.
 - 🖥️ **Clean, Direct GUI:** Lightweight and intuitive interface designed so every essential option is right in front of you.
 - 🎨 **Appearance Controls:** Change the theme or window opacity directly from the main header. The chosen theme is saved as the default automatically.
-- ⚙️ **Quick App Settings:** Keep the window on top, launch with Windows, or optionally add a drive-volume right-click shortcut. The shortcut only opens JustFormat and selects the volume; manually opening the app and checking the target is more reliable.
 - ✨ **JustFormat Mode:** A session-only simplified format panel with smart defaults. It keeps target selection and explicit format confirmation visible while hiding advanced controls, and assigns the first unused `JustDrive`, `JustDrive2`, etc. volume label.
 - 🚀 **Fast \& Lightweight:** Launches immediately with minimal system footprint.
 
@@ -53,7 +52,7 @@
 
 - 🔄 **Updates \& Source Code:** Follow the project, report bugs, or request features on GitHub:\
   👉 [**github.com/IJUST-Apps**](https://github.com/IJUST-Apps)
-- ☕ **Support Development:** If **JustFormat** rescued a stubborn USB drive and you want to support future free, ad-free tools by **IJUST-Apps**, tips are always appreciated!\
+- ☕ **Support Development:** If **if you want to support future free apps by **IJUST-Apps**, tips are always appreciated!\
   👉 [**ko-fi.com/ijustapps**](https://ko-fi.com/ijustapps)
 
 **Bitcoin : bc1q35l5g69qj29d58y2g2yl66ujmv2ygntghtmav8**
