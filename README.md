@@ -18,13 +18,14 @@
 ---
 
 ## ✨ Features
-⚡ JustFormat Mode: A session-only simplified format panel with smart defaults.
-🔓 Disable Write Protection: Built-in option to strip software read-only / write-protection attributes from stubborn drives before formatting.
-📜 Direct Real-Time Logs: Built-in live log console shows exact status updates, commands, and results at every step so you are never left guessing.
-🖥️ Clean, Direct GUI: Lightweight and intuitive interface designed so every essential option is right in front of you.
-🎨 Appearance Controls: many themes to choose good design shouldn't be a trade-off
-⚙️ Quick App Settings: optionally add a drive-volume right-click menu shortcut.
-🚀 Fast & Lightweight: Launches immediately with minimal system footprint.tem footprint.
+- ⚡ **JustFormat Mode:** A session-only simplified format panel with smart defaults.
+- 🔓 **Disable Write Protection:** Built-in option to strip software read-only / write-protection attributes from stubborn drives before formatting.
+- 📜 **Direct Real-Time Logs:** Built-in live log console shows exact status updates, commands, and results at every step so you are never left guessing.
+- 🖥️ **Clean, Direct GUI:** Lightweight and intuitive interface designed so every essential option is right in front of you.
+- 🎨 **Appearance Controls:** many themes to choose good design shouldn't be a trade-off
+- ⚙️ **Quick App Settings:** optionally add a drive-volume right-click  menu shortcut. 
+- 🚀 **Fast \& Lightweight:** Launches immediately with minimal system footprint.
+
 
 ---
 
