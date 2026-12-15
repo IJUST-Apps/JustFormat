@@ -18,14 +18,13 @@
 ---
 
 ## ✨ Features
-
-- ⚡ **Simple \& Direct Formatting:** Single-target mode is enabled by default and lists each physical disk above its indented volumes. Select a volume to format only that volume, or select the disk parent to format the whole disk.
-- 🔓 **Disable Write Protection:** Built-in option to strip software read-only / write-protection attributes from stubborn drives before formatting.
-- 📜 **Direct Real-Time Logs:** Built-in live log console shows exact status updates, commands, and results at every step so you are never left guessing.
-- 🖥️ **Clean, Direct GUI:** Lightweight and intuitive interface designed so every essential option is right in front of you.
-- 🎨 **Appearance Controls:** Change the theme or window opacity directly from the main header. The chosen theme is saved as the default automatically.
-- ✨ **JustFormat Mode:** A session-only simplified format panel with smart defaults. It keeps target selection and explicit format confirmation visible while hiding advanced controls, and assigns the first unused `JustDrive`, `JustDrive2`, etc. volume label.
-- 🚀 **Fast \& Lightweight:** Launches immediately with minimal system footprint.
+⚡ JustFormat Mode: A session-only simplified format panel with smart defaults.
+🔓 Disable Write Protection: Built-in option to strip software read-only / write-protection attributes from stubborn drives before formatting.
+📜 Direct Real-Time Logs: Built-in live log console shows exact status updates, commands, and results at every step so you are never left guessing.
+🖥️ Clean, Direct GUI: Lightweight and intuitive interface designed so every essential option is right in front of you.
+🎨 Appearance Controls: many themes to choose good design shouldn't be a trade-off
+⚙️ Quick App Settings: optionally add a drive-volume right-click menu shortcut.
+🚀 Fast & Lightweight: Launches immediately with minimal system footprint.tem footprint.
 
 ---
 
