@@ -1,6 +1,6 @@
 # 💾 JustFormat
 
-**Free clean, Efficient Windows drive formatter with built-in write-protection removal and real-time live formatting process log — zero bloatware, just what you need.**
+**Free clean, Efficient Windows drive formatter with built-in write-protection removal and Errors &bad sectors fixer  — zero bloatware, just what you need.**
 ![JustFormat Gray Theme](GUI-GRAY.jpg)
 
 [License: GPL v3](https://www.gnu.org/licenses/gpl-3.0) [Platform:[ Open Source](https://github.com/IJUST-Apps)](https://ijust-apps.github.io/) [Support on Ko-fi](https://ko-fi.com/ijustapps)
@@ -20,12 +20,12 @@
 ## ✨ Features
 - ⚡ **JustFormat Mode:** A session-only simplified format panel with smart defaults.
 - 🔓 **Disable Write Protection:** Built-in option to strip software read-only / write-protection attributes from stubborn drives before formatting.
+- 🛠️ **Fix Bad Sectors & Errors** — fix bad sectors and errors on your drive
 - 📜 **Direct Real-Time Logs:** Built-in live log console shows exact status updates, commands, and results at every step so you are never left guessing.
 - 🖥️ **Clean, Direct GUI:** Lightweight and intuitive interface designed so every essential option is right in front of you.
 - 🎨 **Appearance Controls:** many themes to choose good design shouldn't be a trade-off
 - ⚙️ **Quick App Settings:** optionally add a drive-volume right-click  menu shortcut. 
 - 🚀 **Fast \& Lightweight:** Launches immediately with minimal system footprint.
-
 
 ---
 
